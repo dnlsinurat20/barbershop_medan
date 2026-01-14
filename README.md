@@ -87,4 +87,4 @@ visualizations/
 
 Output charts (RFM Scatter Plot, etc.)
 
-Created by [Your Name]
+Created by Daniel Sinurat
